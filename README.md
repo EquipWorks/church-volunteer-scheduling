@@ -12,21 +12,21 @@
 <p align="center">
   <a href="https://demo.church4christ.org/en/sandbox"><b>Live demo</b></a> ·
   <a href="https://github.com/EquipWorks/church4christ">Church4Christ</a> ·
-  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/setup.md">Setup guide</a> ·
+  <a href="https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/setup.md">Setup guide</a> ·
   <a href="#中文简介">中文简介</a> ·
   <a href="https://equipworks.org">EquipWorks</a>
 </p>
 
-[![Release](https://img.shields.io/badge/release-v1.9.3-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.3)
+[![Release](https://img.shields.io/badge/release-v1.9.4-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/releases/tag/v1.9.4)
 [![License: GPL v3](https://img.shields.io/badge/license-GPL--3.0-317c67?labelColor=143c35)](LICENSE)
-[![12 languages](https://img.shields.io/badge/languages-12-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/i18n.md)
+[![13 languages](https://img.shields.io/badge/languages-13-317c67?labelColor=143c35)](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/i18n.md)
 [![Runs on Cloudflare Workers](https://img.shields.io/badge/runs%20on-Cloudflare%20Workers-416889?labelColor=143c35)](https://workers.cloudflare.com/)
 
 **Schedule worship, kids, hospitality, and tech teams. Volunteers confirm or decline from an email link, block out dates, and subscribe to their serving calendar.**
 
 This repository is the **Volunteer Scheduling** edition of [Church4Christ](https://github.com/EquipWorks/church4christ), an open-source
 church management system and website. It contains no separate code: the quick start below
-installs Church4Christ v1.9.3 with only the Volunteer Scheduling features switched on (Volunteer Scheduling, Spiritual Gifts, People & Households).
+installs Church4Christ v1.9.4 with only the Volunteer Scheduling features switched on (Volunteer Scheduling, Spiritual Gifts, People & Households).
 Everything else stays off until you turn it on.
 
 ## What you get
@@ -39,17 +39,17 @@ Everything else stays off until you turn it on.
 - **Reminders and a weekly digest.** Unconfirmed volunteers get a reminder before their service, and everyone who serves in the next seven days gets a weekly list.
 - **Personal schedule and calendar feed.** Each volunteer has a schedule page and a private subscribe link for Apple Calendar, Google Calendar, or Outlook.
 - **Apply to serve and a spiritual gifts quiz.** An opportunity board, team applications that leaders approve, and a 40-statement gifts quiz that recommends ministries.
-- **12 interface languages** throughout, including English and Chinese.
+- **13 interface languages** throughout, including English and Chinese.
 
 ## Screenshots
 
-![The scheduling matrix: plans down one axis, positions across the other](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/serve/matrix.png)
+![The scheduling matrix: plans down one axis, positions across the other](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/serve/matrix.png)
 
-![A plan with every position and each volunteer's status](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/serve/plan-detail.png)
+![A plan with every position and each volunteer's status](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/serve/plan-detail.png)
 
-![The volunteer's serve page with upcoming assignments and open slots](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/serve/serve-landing.png)
+![The volunteer's serve page with upcoming assignments and open slots](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/serve/serve-landing.png)
 
-![Spiritual gifts quiz results with ministry recommendations](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.3/docs/images/serve/gifts-results.png)
+![Spiritual gifts quiz results with ministry recommendations](https://raw.githubusercontent.com/EquipWorks/church4christ/v1.9.4/docs/images/serve/gifts-results.png)
 
 ## Try the live demo
 
@@ -61,7 +61,7 @@ You need [Git](https://git-scm.com/) and [Node.js](https://nodejs.org/) 26.14.0 
 These commands work in macOS and Linux terminals and in Windows PowerShell.
 
 ```bash
-git clone --depth 1 --branch v1.9.3 https://github.com/EquipWorks/church4christ.git my-church
+git clone --depth 1 --branch v1.9.4 https://github.com/EquipWorks/church4christ.git my-church
 cd my-church
 npm ci
 npm run onboard -- --preset volunteer-scheduling
@@ -95,14 +95,14 @@ that line, restart, and request a link: it prints to the terminal instead of bei
 This is the complete Church4Christ codebase with a focused starting point. When you are
 ready, an administrator can turn on more features (sermons, events, volunteers, groups,
 check-in, and more) in **Settings → Modules**, without reinstalling. Upgrades follow the
-main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/upgrade.md).
+main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/upgrade.md).
 
 ## Learn more
 
-- [Volunteer scheduling](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/features/volunteer-serve.md)
-- [Email and automation](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/features/email-automation.md)
-- [People & households](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/features/people-households.md)
-- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.3/docs/setup.md)
+- [Volunteer scheduling](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/features/volunteer-serve.md)
+- [Email and automation](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/features/email-automation.md)
+- [People & households](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/features/people-households.md)
+- [Putting it online with Cloudflare](https://github.com/EquipWorks/church4christ/blob/v1.9.4/docs/setup.md)
 
 ## 中文简介
 
@@ -118,7 +118,7 @@ main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/bl
 - 还没有确认的同工会在服事前收到提醒；未来七天内有服事的人，每周会收到一份服事摘要。
 - 每位同工都有自己的服事页面，并可用私人链接订阅到 Apple 日历、Google 日历或 Outlook。
 - 服事机会看板、由负责人审核的团队申请，以及 40 题恩赐测验，推荐适合的事工。
-- 支持 12 种界面语言（含中英文）。
+- 支持 13 种界面语言（含中英文）。
 
 #### 使用前请了解
 
@@ -126,7 +126,7 @@ main repository's [upgrade guide](https://github.com/EquipWorks/church4christ/bl
 - 排班是在有日期的计划里逐个岗位安排，没有自动轮班功能替你分派同工。
 
 本仓库是 [Church4Christ](https://github.com/EquipWorks/church4christ) 的单一功能版本，不包含另外的代码。按上面的快速开始安装后，
-得到的是完整的 Church4Christ v1.9.3，只预先开启了这一组功能；以后可以在「设置 → 功能模块」里开启更多功能。
+得到的是完整的 Church4Christ v1.9.4，只预先开启了这一组功能；以后可以在「设置 → 功能模块」里开启更多功能。
 
 在自己的电脑上运行 `npm run dev` 时，网站会自动以首位管理员的身份登录，因为安装程序已把该邮箱写入 `.dev.vars` 的 `AUTH_DEV_BYPASS_EMAIL`。
 要测试真正的登录，请删除这一行、重新启动并申请登录链接；链接会显示在终端里，不会寄出邮件。
